@@ -105,12 +105,12 @@ I realized did not know enough discrete math to do it honestly. That reason is t
 **2014–2016 — Geometri (acquired by Acuity Brands).** Built the prototype servers. The lead wanted data in RAM because it beat DynamoDB on reads. It did.
 It also removed durability, which was the only axis that mattered.
 
-**2016–2017 — Apto.** Source-driven deployment for a Salesforce managed
+**2014–2016 — Apto.** Source-driven deployment for a Salesforce managed
 package, 2016. Also the year I learned that a commission engine can be
 arithmetically perfect and still be wrong, because the hard part is not
 computing the residue — it is assigning it.
 
-**2017 — Flowhub.** Proposed the fix for purchase-limit looping before the
+**2016–Aug 2017 — Flowhub.** Proposed the fix for purchase-limit looping before the
 Sweet Leaf raid: hash the license details, verify the limit against a public
 ledger. Enforcement without identification. Sweet Leaf lost 26 licenses and
 three owners went to prison; their implicit defense was not that they did not know where
