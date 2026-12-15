@@ -153,10 +153,11 @@ VP told a room of engineers it was fine, because I was going to fix it. I handed
 in my notice that week and was gone by June 2021. I was not going to be the
 person who absorbed the cost of an undecided boundary and called it a fix.
 
-I was granted at $33 on 14 October 2019. The last time I looked, the share price
-was $2 — a sixteenth of the grant. Marked honestly, with the option stack
-counted, it was closer to a fiftieth. The market did not punish a lint rule. It
-priced a company that could not decide who owned a seam.
+<!-- I was granted at $33 on 14 October 2019. The last time I looked, the share price
+was $2 - a sixteenth of the grant. Marked honestly, with the option stack
+counted, it was closer to a fiftieth. -->
+The market did not punish a lint rule. It priced a company that could not decide
+who owned a seam.
 
 ---
 
