@@ -102,7 +102,7 @@ Genomic sorting applied to warehouse pick routing: inspired in college by a
 traveling salesman weighted by product density. Abandoned on purpose, because
 I realized did not know enough discrete math to do it honestly. That reason is the artifact.
 
-**2014–2016 — Geometri (acquired by Acuity Brands).** Built the prototype servers. The lead wanted data in RAM because it beat DynamoDB on reads. It did.
+**Geometri (acquired by Acuity Brands).** Built the prototype servers. The lead wanted data in RAM because it beat DynamoDB on reads. It did.
 It also removed durability, which was the only axis that mattered.
 
 **2014–2016 — Apto.** Source-driven deployment for a Salesforce managed
